@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS2 Lineups</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            color-scheme: dark;
+            color: #f5f5f5;
+            background: linear-gradient(180deg, #0f1117 0%, #10131a 45%, #13171f 100%);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            min-height: 100%;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: radial-gradient(circle at top, rgba(36, 50, 84, 0.5), transparent 35%),
+                        linear-gradient(180deg, #10131a 0%, #0b0e14 100%);
+            color: #f3f4f6;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .page-header h1 {
+            font-family: 'Black Ops One', cursive;
+            font-size: clamp(3rem, 5vw, 5rem);
+            margin: 0;
+            letter-spacing: 0.35rem;
+            text-transform: uppercase;
+            text-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+        }
+
+        .page-header p {
+            margin: 16px auto 0;
+            max-width: 720px;
+            color: #b8c0d1;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            justify-items: center;
+        }
+
+        .map-button {
+            position: relative;
+            width: 100%;
+            max-width: 320px;
+            height: 220px;
+            border: none;
+            border-radius: 24px;
+            overflow: hidden;
+            cursor: pointer;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 16px;
+            color: white;
+            font-family: 'Black Ops One', cursive;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            text-shadow: 0 4px 18px rgba(0, 0, 0, 0.8);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+        }
+
+        .map-button::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 30%, rgba(0, 0, 0, 0.65) 100%);
+        }
+
+        .map-button span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .map-button:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 24px 52px rgba(0, 0, 0, 0.32);
+        }
+
+        .dust2-button {
+            background-image: url('https://cslabez.com/wp-content/uploads/2024/03/All-CS2-Dust-2-map-callouts.jpg');
+        }
+
+        .mirage-button {
+            background-image: url('https://images.gamebanana.com/img/ss/mods/6939cff026ad7.jpg');
+        }
+
+        .inferno-button {
+            background-image: url('https://cslabez.com/wp-content/uploads/2023/04/Inferno.jpg');
+        }
+
+        .nuke-button {
+            background-image: url('https://tse4.mm.bing.net/th/id/OIP.RcAWBCQdk8kCeuzf56dYKwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3');
+        }
+
+        .cache-button {
+            background-image: url('https://blog.ggboost.com/bl-content/uploads/pages/f94d858344d7e6ab20415e43dfb5fa33/cs2-cache-map-returns-thumb.webp');
+        }
+
+        .aura-button {
+            background-image: url('https://tse1.mm.bing.net/th/id/OIP.s_PydwlRACk95o2hs6YZpwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3');
+        }
+
+        .footer-note {
+            margin-top: 42px;
+            text-align: center;
+            color: #8f98ab;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="page-header">
+            <h1>CS2 Lineups</h1>
+            <p>Selecciona tu mapa favorito y entra directo a los line ups de Counter-Strike 2. Botones con fondos a escala y estilo moderno para navegar fácil.</p>
+        </section>
+
+        <section class="button-grid">
+            <button class="map-button dust2-button" onclick="window.location.href='proyectodust2BOTON.html'"><span>Dust 2</span></button>
+            <button class="map-button mirage-button" onclick="window.location.href='mirage.html'"><span>Mirage</span></button>
+            <button class="map-button inferno-button" onclick="window.location.href='infernoboton.html'"><span>Inferno</span></button>
+            <button class="map-button nuke-button" onclick="window.location.href='nukeboton.html'"><span>Nuke</span></button>
+            <button class="map-button cache-button" onclick="window.location.href='cacheboton.html'"><span>Cache</span></button>
+            <button class="map-button aura-button" onclick="window.location.href='AnubisBOTON.html'"><span>Anubis</span></button>
+        </section>
+
+        <p class="footer-note">Página diseñada para navegar rápido y con estilo. Puedes seguir agregando mapas y line ups.</p>
+    </main>
+</body>
+</html>
